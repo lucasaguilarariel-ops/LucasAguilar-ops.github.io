@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Autos</title>
+    <style>
+        body {
+            background-color: #111111;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 50px;
+            padding: 20px;
+            margin: 0;
+            background-color: #ff0000;
+        }
+
+        .autos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .auto {
+            background-color: white;
+            color: black;
+            width: 300px;
+            margin: 15px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .auto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .marca {
+            font-size: 20px;
+            color: #666666;
+            margin-top: 10px;
+        }
+
+        .nombre {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .precio {
+            font-size: 28px;
+            font-weight: bold;
+            color: #008000;
+            margin: 10px 0 20px 0;
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+            font-size: 20px;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>VENTA DE AUTOS</h1>
+
+    <div class="autos">
+
+        <div class="auto">
+            <img src="https://www.format.com/wp-content/uploads/velito-iDK6fOujk-A-unsplash.jpg.jpg" alt="Nissan Silvia">
+            <div class="marca">NISSAN</div>
+            <div class="nombre">Silvia S15</div>
+            <div class="precio">$45.000</div>
+        </div>
+
+        <div class="auto">
+            <img src="https://mesvoitures.ch/wp-content/uploads/2024/11/alexandru-ivanov-NEbRIyfPcTs-unsplash.jpg" alt="Toyota Supra">
+            <div class="marca">TOYOTA</div>
+            <div class="nombre">Supra MK4</div>
+            <div class="precio">$55.000</div>
+        </div>
+
+        <div class="auto">
+            <img src="https://static1.topspeedimages.com/wordpress/wp-content/uploads/2024/11/alexandru-ivanov-NEbRIyfPcTs-unsplash.jpg" alt="Mazda RX-7">
+            <div class="marca">MAZDA</div>
+            <div class="nombre">RX-7</div>
+            <div class="precio">$40.000</div>
+        </div>
+
+    </div>
+
+    <div class="footer">Hecho por Lucas</div>
+
+</body>
+</html>
